@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Nexa delivers precision frontend engineering, UI/UX architecture, and digital growth strategies for modern technology teams."
+    />
+    <title>Nexa – Modern Digital Solutions</title>
+
+    <!-- Premium Font Pairing: Syne (Display) + Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- sticky navigation -->
+    <header class="header">
+      <nav class="nav-container" aria-label="main-navigation">
+        <a href="#home" class="brand">
+          <span class="brand-mark">N</span>
+          <span class="brand-text">Nexa <span class="dot">.</span> </span>
+        </a>
+
+        <!-- hamburger checkbox -->
+
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="toggle navigation drawer"
+        />
+        <label for="menu-toggle" class="menu-btn" aria-hidden="true">
+          <span class="bar bar-1"></span>
+          <span class="bar bar-2"></span>
+          <span class="bar bar-3"></span>
+        </label>
+        <div class="nav-shelf">
+          <ul class="nav-list">
+            <li>
+              <a href="#home" class="nav-item">Home</a>
+            </li>
+            <li>
+              <a href="#features" class="nav-item">Features</a>
+            </li>
+            <li>
+              <a href="#about" class="nav-item">About</a>
+            </li>
+            <li>
+              <a href="#services" class="nav-item">Services</a>
+            </li>
+            <li>
+              <a href="#testimonals" class="nav-item">Testimonials</a>
+            </li>
+            <li>
+              <a href="#contact" class="nav-item">Contact</a>
+            </li>
+          </ul>
+          <div class="nav-action">
+            <a href="#contact" class="btn btn-sm btn-primary">Get started</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- hero section -->
+
+      <section id="home" class="hero">
+        <div class="glow-orb" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-text-block">
+            <div class="pill-badge">
+              <span class="pulse-indicator" aria-hidden="true"></span>Modern
+              Digital Solutions
+            </div>
+            <h1 class="hero-headlines">
+              Build Better.<br />
+              <span class="gradient-text">Grow Faster</span>
+            </h1>
+
+            <p class="hero-lead">
+              We engineer high-conversion web platforms, bespoke interface
+              systems, and resilient digital architectures tailored for
+              ambitious teams scaling into competitive markets.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#services" class="btn btn-primary">Explore Services</a>
+              <a href="#about" class="btn btn-outline">Learn More</a>
+            </div>
+
+            <div class="metrics-strip">
+              <div class="metric-unit">
+                <span class="metric-num"
+                  >100 <span class="metric-plus">+</span>
+                </span>
+                <span class="metric-name">Projects Delivered</span>
+              </div>
+              <div class="metric-separator" aria-hidden="true"></div>
+              <div class="metric-unit">
+                <span class="metric-num"
+                  >50<span class="metric-plus">+</span></span
+                >
+                <span class="metric-name">Enterprise Clients</span>
+              </div>
+              <div class="metric-separator" aria-hidden="true"></div>
+              <div class="metric-unit">
+                <span class="metric-num"
+                  >98<span class="metric-percent">%</span></span
+                >
+                <span class="metric-name">Satisfaction Score</span>
+              </div>
+            </div>
+          </div>
+          <!-- custom css -->
+
+          <div class="hero-graphic" aria-hidden="true">
+            <div class="interface-window">
+              <div class="window-topbox">
+                <div class="window-controls">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="window-address">nexa.agency/analytics/v2.6</div>
+                <span class="window-status-pill">LIVE</span>
+              </div>
+              <div class="canvas-grid">
+                <div class="canvas-grid-kpis">
+                  <div class="kpi-box">
+                    <span class="kpi-tag">Conversion Rate</span>
+                    <strong class="kpi-val">+14.2%</strong>
+                    <span class="kpi-subtext">&uarr; vs previous month</span>
+                  </div>
+                  <div class="kpi-box highlight-kpi">
+                    <span class="kpi-val">Active Requests</span>
+                    <strong class="kpi-val"> 99.8k </strong>
+                    <span class="kpi-subtext"> Peak server capacity </span>
+                  </div>
+                </div>
+                <!-- bar chart -->
+                <div class="chart-box">
+                  <div class="chart-bars-wrap">
+                    <div class="bar-col" style="--bar-val: 35%"></div>
+                    <div class="bar-col" style="--bar-val: 55%"></div>
+                    <div class="bar-col" style="--bar-val: 45%"></div>
+                    <div class="bar-col" style="--bar-val: 35%"></div>
+                    <div class="bar-col" style="--bar-val: 80%"></div>
+                    <div class="bar-col peak" style="--bar-val: 100%"></div>
+                    <div class="bar-col" style="--bar-val: 65%"></div>
+                    <div class="bar-col" style="--bar-val: 90%"></div>
+                  </div>
+                  <div class="chart-baseline">
+                    <span>Mon</span><span>Tue</span><span>Wed</span
+                    ><span>Thu</span><span>Fri</span><span>Sat</span
+                    ><span>Sun</span>
+                  </div>
+                </div>
+                <div class="canvas-footer-row">
+                  <div class="deployment-badge">
+                    <span class="green-dot"></span>Core System Optimized
+                  </div>
+                  <span class="latency-readout">0.24s TTFB</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- FEATURES SECTION -->
+      <section id="features" class="section bg-tint">
+        <div class="container">
+          <div class="section-intro">
+            <span class="kicker">core-Capabilities</span>
+            <h1 class="section-heading">Everything you need to grow online</h1>
+
+            <p class="section-subtext">
+              Purpose-built engineering designed for agility, scale, and
+              long-term brand authority.
+            </p>
+          </div>
+          <div class="cards-grid">
+            <article class="feature-card">
+              <div class="feature-icon-wrapper" aria-hidden="true">
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polygon
+                    points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+                  ></polygon>
+                </svg>
+              </div>
+              <h3 class="card-title">Fat Performance</h3>
+              <p class="card-description">
+                Engineered with clean DOM hierarchy and minimal asset overhead
+                to achieve high Core Web Vitals and lower bounce rates.
+              </p>
+              <a href="#services" class="inline-arrow-link">
+                <span>Learn More </span>
+              
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+              </a>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon-wrapper" aria-hidden="true">
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <h3 class="card-title">Modern Design</h3>
+              <p class="card-description">
+                Cohesive design tokens, balanced visual contrast, and refined
+                typography systems that establish immediate credibility with
+                users.
+              </p>
+              <a href="#services" class="inline-arrow-link">
+                <span>Learn More</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon-wrapper" aria-hidden="true">
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                  <line x1="8" x2="16" y1="21" y2="21"></line>
+                  <line x1="12" x2="12" y1="17" y2="21"></line>
+                </svg>
+              </div>
+              <h3 class="card-title">Fully Responsive</h3>
+              <p class="card-description">
+                Precision fluid layouts built using modern CSS Grid and Flexbox
+                that adapt smoothly across smartphones, tablets, and desktops.
+              </p>
+              <a href="#services" class="inline-arrow-link">
+                <span>Learn More</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About section -->
+
+      <section id="about" class="section">
+        <div class="container about-layout">
+            <div class="about-narrative">
+                <span class="kicker">About Nexa</span>
+                <h2 class="section-heading">We turn ideas into digital experiences.</h2>
+                <p class="narrative-p">By avoiding unnecessary code bloat and prioritizing human-first ergonomics, our systems deliver consistent performance across demanding multi-device environments.</p>
+                <ul class="differentiators-list">
+            <li class="differentiator-item">
+              <div class="check-box" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <span>Clean and modern designs</span>
+            </li>
+            <li class="differentiator-item">
+              <div class="check-box" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <span>Clean and Modern Designs</span>
+            </li>
+            <li class="differentiator-item">
+              <div class="check-box" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <span>User-focused experiences</span>
+            </li>
+          </ul>
+          <div class="about-action">
+            <a href="#contact" class="btn btn-primary">Work with us</a>
+          </div>
+        </div>
+
+        <!-- custom css -->
+
+        <div class="about-graphic" aria-hidden="true">
+            <div class="stack-card-cluster">
+                <div class="stack-pill-top">Engineering Framework</div>
+                <div class="stack-layer layer-3">
+                    <span class="layer-title">UI-UX Interaction system</span>
+                    <span class="layer-meta">Accessibility AAA &bull; Fluid Tokens </span>
+                </div>
+                <div class="stack-layer layer-2">
+                    <span class="layer-title">Semantic Layout Core</span>
+                    <span class="layer-meta">Zero-JS Responsive Hierarchy</span>
+                </div>
+                <div class="stack-layer layer-1">
+                    <span class="layer-title">Optimized css engine</span>
+                    <span class="layer-meta">High-Speed Asset Processing</span>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- services section -->
+       <section class="section bg-tint" id="sevices">
+        <div class="container">
+            <div class="section-intro">
+                <span class="kicker">Service Offerings</span>
+                <h2 class="section-heading">Strategic Solutions for Modern Web Growth</h2>
+          <p class="section-subtext">Tailored engineering and strategy packages designed to elevate your company's market position.</p>
+            </div>
+            <div class="cards-grid">
+
+                <!-- services-1 -->
+                <article class="service-card">
+                    <div class="service-header">
+                        <span class="service-index" aria-hidden="true">01</span>
+                        <span class="service-dot" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="card-title">Web Development</h3>
+            <p class="card-description">
+              Modular, performant websites and web application frontends crafted with strict semantic standards, responsive styling, and fast rendering.
+            </p>
+            <a href="#contact" class="inline-arrow-link">
+                <span>Explore Service</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+                </article>
+
+                <!-- Service 2 -->
+          <article class="service-card">
+            <div class="service-header">
+              <span class="service-index" aria-hidden="true">02</span>
+              <span class="service-dot" aria-hidden="true"></span>
+            </div>
+            <h3 class="card-title">UI / UX Design</h3>
+            <p class="card-description">
+              Systematic wireframes, high-fidelity prototypes, and cohesive UI libraries built with rigorous typographic scales and purposeful interactive states.
+            </p>
+            <a href="#contact" class="inline-arrow-link">
+              <span>Explore Service</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card">
+            <div class="service-header">
+              <span class="service-index" aria-hidden="true">03</span>
+              <span class="service-dot" aria-hidden="true"></span>
+            </div>
+            <h3 class="card-title">Digital Strategy</h3>
+            <p class="card-description">
+              Holistic technical audits, SEO architectures, and customer journey roadmaps engineered to turn technical speed into business velocity.
+            </p>
+            <a href="#contact" class="inline-arrow-link">
+              <span>Explore Service</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+            </div>
+        </div>
+       </section>
+
+
+       <!-- ==================== TESTIMONIALS SECTION ==================== -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-intro">
+          <span class="kicker">Client Endorsements</span>
+          <h2 class="section-heading">Trusted by forward-thinking teams.</h2>
+          <p class="section-subtext">Hear directly from product leaders who partnered with Nexa to scale their web presence.</p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Testimonial 1 -->
+          <article class="testimonial-card">
+            <div class="star-rating" aria-label="5 out of 5 stars">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+            </div>
+            <blockquote class="testimonial-body">
+              "Nexa transformed our web platform from a slow portal into an ultra-fast customer acquisition channel. The code quality is top tier."
+            </blockquote>
+            <div class="client-profile">
+              <div class="avatar-monogram" aria-hidden="true">SC</div>
+              <div class="client-meta">
+                <strong class="client-name">Sarah Chen</strong>
+                <span class="client-position">CTO, Apex Dynamics</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="testimonial-card">
+            <div class="star-rating" aria-label="5 out of 5 stars">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+            </div>
+            <blockquote class="testimonial-body">
+              "Their design intuition and attention to responsiveness are unmatched. Our bounce rate dropped by 40% in just two months."
+            </blockquote>
+            <div class="client-profile">
+              <div class="avatar-monogram" aria-hidden="true">MR</div>
+              <div class="client-meta">
+                <strong class="client-name">Marcus Reynolds</strong>
+                <span class="client-position">Founder, Pulse Ventures</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="testimonial-card">
+            <div class="star-rating" aria-label="5 out of 5 stars">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+            </div>
+            <blockquote class="testimonial-body">
+              "Working with Nexa was effortless. They delivered our complete platform ahead of schedule with zero layout bugs across devices."
+            </blockquote>
+            <div class="client-profile">
+              <div class="avatar-monogram" aria-hidden="true">EL</div>
+              <div class="client-meta">
+                <strong class="client-name">Elena Lawson</strong>
+                <span class="client-position">Head of Product, Veloce Labs</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA SECTION ==================== -->
+    <section class="cta-banner">
+      <div class="cta-mesh" aria-hidden="true"></div>
+      <div class="container cta-container">
+        <h2 class="cta-headline">Ready to build something amazing?</h2>
+        <p class="cta-copy">Let's turn your idea into a powerful digital experience.</p>
+        <a href="#contact" class="btn btn-light-glow">Start a Project</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-columns">
+      
+      <!-- Column 1: Brand -->
+      <div class="footer-col brand-col">
+        <a href="#home" class="brand footer-brand">
+          <span class="brand-mark">N</span>
+          <span class="brand-text">Nexa<span class="dot">.</span></span>
+        </a>
+        <p class="footer-tagline">
+          Crafting modern digital solutions with clean code, purposeful design systems, and responsive architectures.
+        </p>
+        <div class="socials-nav" aria-label="Social media links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-chip">Instagram</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-chip">Facebook</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-chip">LinkedIn</a>
+        </div>
+      </div>
+
+      <!-- Column 2: Navigation Links -->
+      <div class="footer-col">
+        <h4 class="footer-title">Navigation</h4>
+        <ul class="footer-nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Contact Info -->
+      <div class="footer-col">
+        <h4 class="footer-title">Contact</h4>
+        <div class="contact-details">
+          <div class="contact-entry">
+            <span class="contact-label">Email</span>
+            <a href="mailto:hello@nexa.agency" class="contact-val">hello@nexa.agency</a>
+          </div>
+          <div class="contact-entry">
+            <span class="contact-label">Phone</span>
+            <a href="tel:+18005550199" class="contact-val">+91 93425678751 </a>
+          </div>
+          <div class="contact-entry">
+            <span class="contact-label">Location</span>
+            <span class="contact-val">100 Innovation Blvd, Suite 400, Pune ,india</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom-bar">
+      <div class="container footer-bottom-flex">
+        <p>&copy; 2026 Nexa. All rights reserved.</p>
+        <span class="footer-badge">Built with Semantic HTML5 &amp; Modern CSS3</span>
+      </div>
+    </div>
+  </footer>
+  </body>
+</html>
